@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>隐私政策</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 3rem auto;
+            padding: 0 20px;
+            line-height: 1.6;
+            color: #222;
+        }
+        h1, h2 {
+            color: #111;
+        }
+        hr {
+            margin: 2rem 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>隐私政策</h1>
+    <p>最近更新：<strong>2026年12月03日</strong></p>
+    <p>本隐私政策说明我们在您使用本应用时，对于信息收集、使用、披露的规则与流程，同时告知您的隐私权利以及相关法律对您的保护。</p>
+    <p>我们使用您的数据来提供并优化本应用。使用本应用，即代表您同意按照本隐私政策的约定收集、使用相关信息。</p>
+
+    <h2>释义与定义</h2>
+    <h3>释义</h3>
+    <p>首字母大写的词汇拥有下文定义的含义。无论单词是单数还是复数形式，定义保持一致。</p>
+    <h3>定义</h3>
+    <ul>
+        <li><strong>应用</strong>：指您从Google Play安装的这款游戏。</li>
+        <li><strong>开发者</strong>：即本应用的开发方。</li>
+        <li><strong>个人数据</strong>：可以识别自然人身份的信息，例如广告标识符。</li>
+        <li><strong>设备</strong>：可以访问本应用的设备，如智能手机、平板。</li>
+        <li><strong>AdMob</strong>：由Google运营的第三方广告服务提供商。</li>
+    </ul>
+
+    <h2>我们收集的信息</h2>
+    <p>当您使用本应用时，会自动收集以下数据：</p>
+    <ul>
+        <li><strong>广告标识符</strong>：由AdMob用于投放广告、统计广告效果。</li>
+    </ul>
+    <p><strong>我们不会收集：</strong>您的姓名、邮箱、手机号、位置信息、支付信息、账号凭证以及其他可识别个人身份的信息。本应用不支持用户注册和登录。</p>
+
+    <h2>我们如何使用您的数据</h2>
+    <ul>
+        <li>通过Google AdMob展示广告。</li>
+        <li>统计广告投放效果，展示匹配的广告。</li>
+        <li>遵守Google Play平台政策要求。</li>
+    </ul>
+
+    <h2>信息共享</h2>
+    <p>我们仅将收集到的数据共享给以下第三方服务商：</p>
+    <ul>
+        <li><strong>Google AdMob</strong>：用于广告投放。其隐私政策：<a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></li>
+    </ul>
+    <p>我们绝不会向任何第三方出售您的个人数据。</p>
+
+    <h2>数据传输安全</h2>
+    <p>所有广告相关数据均通过HTTPS加密安全传输。</p>
+
+    <h2>您的权利与数据删除方式</h2>
+    <p>您可以随时在安卓系统设置中重置广告标识符：安卓设置 → Google → 广告，重置广告ID。重置之后，该标识符将不再用于基于旧标识的个性化广告追踪。</p>
+    <p>如果您不同意本政策，您可以停止使用本应用。</p>
+
+    <h2>儿童隐私</h2>
+    <p>本应用并非面向13周岁以下儿童，我们不会主动收集13周岁以下儿童的个人信息。</p>
+
+    <h2>隐私政策的变更</h2>
+    <p>我们可能会不定期更新本隐私政策。更新后的版本会发布在本页面，并更新“最近更新”日期。</p>
+
+    <h2>联系我们</h2>
+    <p>如果您对本隐私政策有疑问，可以通过邮箱联系我们：<strong>liuyuwade68@gmail.com</strong></p>
+</body>
+</html>

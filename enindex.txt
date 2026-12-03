@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 3rem auto;
+            padding: 0 20px;
+            line-height: 1.6;
+            color: #222;
+        }
+        h1, h2 {
+            color: #111;
+        }
+        hr {
+            margin: 2rem 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy</h1>
+    <p>Last updated: <strong>December 03, 2026</strong></p>
+    <p>This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Application and tells You about Your privacy rights and how the law protects You.</p>
+    <p>We use Your data to provide and improve the Application. By using the Application, You agree to the collection and use of information in accordance with this Privacy Policy.</p>
+
+    <h2>Interpretation and Definitions</h2>
+    <h3>Interpretation</h3>
+    <p>The words of which the initial letter is capitalized have meanings defined under the following conditions. The following definitions shall have the same meaning regardless of whether they appear in singular or in plural.</p>
+    <h3>Definitions</h3>
+    <ul>
+        <li><strong>Application</strong>: Refers to the game you installed from Google Play.</li>
+        <li><strong>Developer</strong>: Us, the creator of this Application.</li>
+        <li><strong>Personal Data</strong>: Information that can identify an individual, such as Advertising ID.</li>
+        <li><strong>Device</strong>: Any device that can access the Application such as a smartphone or tablet.</li>
+        <li><strong>AdMob</strong>: Third-party advertising service provider operated by Google.</li>
+    </ul>
+
+    <h2>Information We Collect</h2>
+    <p>We may collect the following data automatically when you use the Application:</p>
+    <ul>
+        <li><strong>Advertising ID</strong>: Used by AdMob for serving advertisements and ad performance analytics.</li>
+    </ul>
+    <p><strong>We DO NOT collect:</strong> Your name, email address, phone number, location data, payment information, account credentials or any other personal identifiable information. This application does not support user registration or login.</p>
+
+    <h2>How We Use Your Data</h2>
+    <ul>
+        <li>To serve advertisements via Google AdMob.</li>
+        <li>To measure advertising effectiveness and display relevant ads.</li>
+        <li>To comply with Google Play policy requirements.</li>
+    </ul>
+
+    <h2>Sharing Your Information</h2>
+    <p>We share collected data only with the following third-party service provider:</p>
+    <ul>
+        <li><strong>Google AdMob</strong>: For advertisement delivery. Their privacy policy: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></li>
+    </ul>
+    <p>We will never sell your personal data to any third parties.</p>
+
+    <h2>Data Transmission Security</h2>
+    <p>All advertising-related data is transmitted securely over HTTPS encryption.</p>
+
+    <h2>Your Rights & Data Deletion</h2>
+    <p>You can reset your Advertising ID in your Android system settings at any time: Android Settings → Google → Ads, reset advertising ID. After resetting, this identifier will no longer be used for personalized ad tracking linked to the old ID.</p>
+    <p>You may stop using this Application if you do not agree with this policy.</p>
+
+    <h2>Children's Privacy</h2>
+    <p>This Application is NOT directed to children under 13 years of age. We do not knowingly collect personal information from children under 13.</p>
+
+    <h2>Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time. We will post the new Privacy Policy on this page and update the "Last updated" date.</p>
+
+    <h2>Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy, you can contact us by email: <strong>liuyuwade68@gmail.com</strong></p>
+</body>
+</html>
